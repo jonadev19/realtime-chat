@@ -6,7 +6,7 @@ import {
 } from "fastify-type-provider-zod";
 import { env } from "./env.js";
 
-const app = fastify({ logger: true }).withTypeProvider<ZodTypeProvider>();
+const app = fastify().withTypeProvider<ZodTypeProvider>();
 
 app.setValidatorCompiler(validatorCompiler);
 app.setSerializerCompiler(serializerCompiler);
