@@ -8,6 +8,13 @@
       "when": 1775900318481,
       "tag": "0000_mixed_darkstar",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1775901652852,
+      "tag": "0001_unknown_the_anarchist",
+      "breakpoints": true
     }
   ]
 }
